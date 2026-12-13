@@ -1,0 +1,5 @@
+0 -> _Head
+6 -> _RightLowerArm
+7 -> _RightHand
+8 -> _Spine
+9 -> _Hips
