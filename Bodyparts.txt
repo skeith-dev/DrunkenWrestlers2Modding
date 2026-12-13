@@ -1,4 +1,5 @@
 0 -> _Head
+5 -> _RightUpperArm
 6 -> _RightLowerArm
 7 -> _RightHand
 8 -> _Spine
