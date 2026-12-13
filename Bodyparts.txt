@@ -1,4 +1,8 @@
 0 -> _Head
+1 -> _Chest
+2 -> _LeftUpperArm (suspected)
+3 -> _LeftLowerArm (suspected)
+4 -> _LeftHand
 5 -> _RightUpperArm
 6 -> _RightLowerArm
 7 -> _RightHand
