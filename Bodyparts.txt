@@ -8,3 +8,9 @@
 7 -> _RightHand
 8 -> _Spine
 9 -> _Hips
+10 -> _LeftUpperLeg
+11 -> _LeftLowerLeg (suspected)
+12 -> _LeftFoot (suspected)
+13 -> _RightUpperLeg (suspected)
+14 -> _RightLowerLeg (suspected)
+15 -> _RightFoot (suspected)
