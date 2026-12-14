@@ -7,7 +7,7 @@ public class TPose : MonoBehaviour {
     private void MoveToward(Rigidbody body, Vector3 target, float stiffness, float damping, float maxAcceleration) {
 
         if(body == null || body.isKinematic) {
-            return
+            return;
         }
 
         Vector3 displacement = target - body.position;
@@ -17,7 +17,7 @@ public class TPose : MonoBehaviour {
             Vector3.ClampMagnitude(
                 acceleration,
                 maxAcceleration
-            )
+            ),
             ForceMode.Acceleration
         );
 
