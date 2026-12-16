@@ -2,7 +2,6 @@ using UnityEngine;
 using DrunkenWrestlers2.Gameplay;
 
 public class TPose : MonoBehaviour {
-    public float force = 200f;
 
     private void MoveToward(Rigidbody body, Vector3 target, float stiffness, float damping, float maxAcceleration) {
 
