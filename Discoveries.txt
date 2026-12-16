@@ -1,0 +1,1 @@
+- What _head considers to be forward (GameplayManager.LocalPlayer.Bodyparts[0].Body.transform.forward) APPEARS to be through the back of the skull, up. Approximately 135 degrees, if 0 degrees is the tip of the nose
