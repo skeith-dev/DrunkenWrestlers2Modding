@@ -24,7 +24,7 @@ public class TPose : MonoBehaviour {
 
     private void FixedUpdate() {
 
-        if (!Input.GetKeyDown(KeyCode.G)) {
+        if (!Input.GetKey(KeyCode.G)) {
             return;
         }
 
@@ -37,7 +37,7 @@ public class TPose : MonoBehaviour {
 
         // Camera look direction, flat on the ground
         Vector3 dir = Vector3.up;
-        MoveToward(rightHand, dir, 100f, 10f, 80f);
+        MoveToward(rightHand, dir, 400f, 10f, 200f);
         
     }
 }
