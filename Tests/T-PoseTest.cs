@@ -29,15 +29,14 @@ public class TPose : MonoBehaviour {
         }
 
         Player me = GameplayManager.LocalPlayer;
+        Ridigbody head = me.Bodyparts[0].Body;
         Rigidbody rightHand = me.Bodyparts[7].Body;
 
         if (me == null || !me.Alive) {
             return;
         }
 
-        // Camera look direction, flat on the ground
-        Vector3 dir = Vector3.up;
-        MoveToward(rightHand, dir, 400f, 10f, 200f);
+        MoveToward(rightHand, head.transform.forward, 400f, 10f, 200f);
         
     }
 }
