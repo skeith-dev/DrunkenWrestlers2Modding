@@ -29,16 +29,20 @@ public class TPose : MonoBehaviour {
         }
 
         Player me = GameplayManager.LocalPlayer;
-        Rigidbody head = me.Bodyparts[0].Body;
+
+        Rigidbody chest = me.Bodyparts[1].Body;
+        Rigidbody leftHand = me.Bodyparts[4].Body;
         Rigidbody rightHand = me.Bodyparts[7].Body;
 
         if (me == null || !me.Alive) {
             return;
         }
 
-		Vector3 target = head.position + head.transform.forward * 1f;
+        Vector3 leftHandTarget = chest.position + chest.transform.right * 1f;
+		Vector3 rightHandTarget = chest.position - chest.transform.right * 1f;
 
-        MoveToward(rightHand, target, 1000f, 10f, 400f);
+        MoveToward(leftHand, leftHandTarget, 1000f, 10f, 400f);
+        MoveToward(rightHand, rightHandTarget, 1000f, 10f, 400f);
         
     }
 }
