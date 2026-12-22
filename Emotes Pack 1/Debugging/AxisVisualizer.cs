@@ -13,6 +13,7 @@ public class AxisVisualizer : MonoBehaviour {
 
     private Material axisMaterial;
 
+    // runs once, before component's first Update()
     private void Start() {
 
         axisMaterial = new Material(
@@ -58,29 +59,25 @@ public class AxisVisualizer : MonoBehaviour {
             return;
         }
 
-        Rigidbody body = me.Bodyparts[bodypartIndex].Body;
+        Rigidbody rigidbody = me.Bodyparts[bodypartIndex].Body;
 
-        if (body == null) {
+        if (rigidbody == null) {
             SetAxesVisible(false);
             return;
         }
 
-        Transform bodyTransform = body.transform;
-        Vector3 origin = bodyTransform.position;
+        Transform rigidbodyTransform = rigidbody.transform;
+        Vector3 origin = rigidbodyTransform.position;
 
-        DrawAxis(xAxis, origin, bodyTransform.right);
-        DrawAxis(yAxis, origin, bodyTransform.up);
-        DrawAxis(zAxis, origin, bodyTransform.forward);
+        DrawAxis(xAxis, origin, rigidbodyTransform.right);
+        DrawAxis(yAxis, origin, rigidbodyTransform.up);
+        DrawAxis(zAxis, origin, rigidbodyTransform.forward);
 
         SetAxesVisible(true);
 
     }
 
-    private void DrawAxis(
-        LineRenderer axis,
-        Vector3 origin,
-        Vector3 direction
-    ) {
+    private void DrawAxis(LineRenderer axis, Vector3 origin, Vector3 direction) {
 
         axis.SetPosition(0, origin);
         axis.SetPosition(1, origin + direction * axisLength);
@@ -95,6 +92,7 @@ public class AxisVisualizer : MonoBehaviour {
 
     }
 
+    // releases dynamically created material when component is destroyed
     private void OnDestroy() {
 
         if (axisMaterial != null) {

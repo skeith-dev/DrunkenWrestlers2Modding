@@ -3,16 +3,16 @@ using DrunkenWrestlers2.Gameplay;
 
 public class TPose : MonoBehaviour {
 
-    private void MoveToward(Rigidbody body, Vector3 target, float stiffness, float damping, float maxAcceleration) {
+    private void MoveToward(Rigidbody rigidbody, Vector3 target, float stiffness, float damping, float maxAcceleration) {
 
-        if(body == null || body.isKinematic) {
+        if(rigidbody == null || rigidbody.isKinematic) {
             return;
         }
 
-        Vector3 displacement = target - body.position;
-        Vector3 acceleration = displacement * stiffness - body.velocity * damping;
+        Vector3 displacement = target - rigidbody.position;
+        Vector3 acceleration = displacement * stiffness - rigidbody.velocity * damping;
 
-        body.AddForce(
+        rigidbody.AddForce(
             Vector3.ClampMagnitude(
                 acceleration,
                 maxAcceleration
