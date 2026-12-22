@@ -1,7 +1,7 @@
 using UnityEngine;
 using DrunkenWrestlers2.Gameplay;
 
-public class Emotes : MonoBehaviour {
+public class TPose : MonoBehaviour {
 
     private void MoveToward(Rigidbody body, Vector3 target, float stiffness, float damping, float maxAcceleration) {
 
